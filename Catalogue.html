@@ -124,7 +124,7 @@
             height: 360px;
             background:
                 linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-                url("images/banner.jpg") center/cover no-repeat;
+                url("images/logo.png") center/cover no-repeat;
 
             display: flex;
             align-items: center;
@@ -704,7 +704,7 @@ function addToCart(name, price, image, category) {
     <header>
 
         <div class="logo">
-            <img src="logo.png"
+            <img src="images/logo.png"
                  alt="KDL Collection Logo">
         </div>
         <div>
@@ -883,7 +883,7 @@ function addToCart(name, price, image, category) {
 
             <!-- PRODUCT GRID -->
 
-            <div class="products-grid">
+            <div class="products-grid" id="productsGrid">
 
                 <!-- PRODUCT 1 -->
 
@@ -892,7 +892,7 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="scarf 1.png"
+                            src="images/scarf 1.png"
                             alt="Premium scraf"
                         >
 
@@ -909,14 +909,14 @@ function addToCart(name, price, image, category) {
 
                         <h3>Premium scarf</h3>
 
-                        <p class="price">₦25,000</p>
+                        <p class="price">₦8,000</p>
 
                           <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Elegant Abaya',
-                                25000,
-                                'scraf 1.png',
+                                'permiun scarf',
+                                8000,
+                                'images/scarf 1.png',
                                 'women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -934,8 +934,8 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="men up & down 2.png"
-                            alt="Men's baggy Set"
+                            src="image/bottled umbrella.png"
+                            alt="bottled umbrella"
                         >
 
                         <button class="heart">
@@ -949,19 +949,19 @@ function addToCart(name, price, image, category) {
                     <div class="product-info">
 
                         <span class="product-category">
-                            Men's Wear
+                            Men's and women's accessories
                         </span>
 
-                        <h3>Men's baggy set</h3>
+                        <h3>Bottled_Umbrella</h3>
 
-                        <p class="price">₦28,000</p>
+                        <p class="price">₦4,500</p>
 
                           <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Men baggy set',
-                                28000,
-                                'men up & down 2.png',
+                                'bottled umbrella',
+                                4500,
+                                'image/bottled umbrella.png',
                                 'men\\'
                                 )"
                         >    Add to Cart    
@@ -977,8 +977,8 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="crop top & trouser 1.png"
-                            alt="Palazzo and Top"
+                            src="image/mini hand fan.png"
+                            alt="mini hand fan"
                         >
 
                         <span class="sale-tag">NEW</span>
@@ -994,19 +994,19 @@ function addToCart(name, price, image, category) {
                     <div class="product-info">
 
                         <span class="product-category">
-                            Women's Wear
+                            accessories
                         </span>
 
-                        <h3>Palazzo & Top</h3>
+                        <h3>Mini_Hand_Fan</h3>
 
-                        <p class="price">₦18,000</p>
+                        <p class="price">₦3,500</p>
 
                           <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Palazzo & Top',
-                                 18000,
-                                'crop top & trouser 1.png',
+                                'mini hand fan',
+                                 3500,
+                                'image/mini hand fan.png',
                                 'women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1024,8 +1024,8 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="men up & down 6.png"
-                            alt="Classic Jacket"
+                            src="image/box counter with time.jpg"
+                            alt="box counter with time"
                         >
 
                         <button class="heart">
@@ -1039,20 +1039,20 @@ function addToCart(name, price, image, category) {
                     <div class="product-info">
 
                         <span class="product-category">
-                            Jackets
+                            accessories
                         </span>
 
-                        <h3>Classic Jacket</h3>
+                        <h3>Box_Counter_With_Time</h3>
 
-                        <p class="price">₦22,000</p>
+                        <p class="price">₦4,000</p>
 
                          <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Classic jacket',
-                                22000,
-                                'men up & down 6.png',
-                                'men\\'
+                                'box counter with time',
+                                4000,
+                                'image/box counter with time.jpg',
+                                'accessories\\'
                                 )"
                         >    🛒 Add to Cart 
                          </button>
@@ -1068,8 +1068,8 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="hijab 1.png"
-                            alt="Premium Hijab"
+                            src="image/p47 wireless bluetooth headphone(black).png"
+                            alt="p47 wireless bluetooth headphone(black)"
                         >
 
                         <span class="sale-tag">NEW</span>
@@ -1081,20 +1081,20 @@ function addToCart(name, price, image, category) {
                     <div class="product-info">
 
                         <span class="product-category">
-                            Hijabs
+                            accessories
                         </span>
 
-                        <h3>Premium Hijab</h3>
+                        <h3>P47_Wireless_Bluetooth_Headphone(black)</h3>
 
-                        <p class="price">₦5,000</p>
+                        <p class="price">₦4,800</p>
 
                           <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Premium Hijab',
-                                5000,
-                                'hijab 1.png',
-                                'women\\'
+                                'P47 wireless bluetooth headphone(black)',
+                                4800,
+                                'image/p47 wireless bluetooth headphone(black).png',
+                                'accessories\\'
                                 )"
                         >    🛒 Add to Cart    
 
@@ -1111,8 +1111,8 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="men baggy trouser 1.png"
-                            alt="Baggy Trousers"
+                            src="image/r7-1 tripod stand(black).png"
+                            alt="r7-1 tripod stand(black)"
                         >
 
                         <button class="heart">
@@ -1126,19 +1126,19 @@ function addToCart(name, price, image, category) {
                     <div class="product-info">
 
                         <span class="product-category">
-                            Trousers
+                            accessories
                         </span>
 
-                        <h3>Baggy Trousers</h3>
+                        <h3>R7-1_Tripod_Stand(black)</h3>
 
-                        <p class="price">₦16,000</p>
+                        <p class="price">₦5,200</p>
 
                          <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Baggy TRouser',
-                                16000,
-                                'men baggy trouser 1.png',
+                                'R7-1 tripod stand(black)',
+                                5200,
+                                'image/r7-1 tripod stand(black).png',
                                 'women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1156,8 +1156,8 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="baggy top 2.png"
-                            alt="Classic TOP"
+                            src="image/pocket prayer mat with compass.png"
+                            alt="pocket prayer mat with compass"
                         >
 
                         <button class="heart">
@@ -1171,19 +1171,19 @@ function addToCart(name, price, image, category) {
                     <div class="product-info">
 
                         <span class="product-category">
-                            Tops & Shirts
+                            prayer accessories
                         </span>
 
-                        <h3>Classic Top</h3>
+                        <h3>Pocket_Prayer_Mat_With_Compass</h3>
 
-                        <p class="price">₦14,000</p>
+                        <p class="price">₦4,500</p>
 
                          <button
                            class="add-cart"
                             onclick="addToCart(
-                                'Classic Top',
-                                 14000,
-                                'baggy top 2.png',
+                                'Pocket_Prayer_Mat_With_Compass',
+                                 4500,
+                                'image/pocket prayer mat with compass.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1201,7 +1201,7 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="Gift box.png"
+                            src="images/Gift box.png"
                             alt="Classic gift box"
                         >
 
@@ -1223,14 +1223,14 @@ function addToCart(name, price, image, category) {
 
                         <h3>Classic gift box</h3>
 
-                        <p class="price">₦12,000</p>
+                        <p class="price">₦10,000</p>
 
                                                  <button
                            class="add-cart"
                             onclick="addToCart(
-                                'GIFT box',
-                                 12000,
-                                'gift box.png',
+                                'gift box',
+                                 10000,
+                                'images/gift box.png',
                                 'wommen\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1241,7 +1241,7 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 8 -->
+                <!-- PRODUCT 9 -->
 
                 <div class="product-card">
      
@@ -1249,7 +1249,7 @@ function addToCart(name, price, image, category) {
                     <div class="product-image">
 
                         <img
-                            src="men up & down 5.png"
+                            src="images/men up & down 5.png"
                             alt="Men's_Set_Of_Armless_Shirt_&_Trouser"
                         >
 
@@ -1278,7 +1278,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Men set of armless shirt & trouser',
                                  12000,
-                                'men up & down 5.png',
+                                'images/men up & down 5.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1291,14 +1291,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 9 -->
+                <!-- PRODUCT 10 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men up & down 6.png"
+                            src="images/men up & down 6.png"
                             alt="Men's_2 in 1_Black_Shirt_&_Trousers_Set"
                         >
 
@@ -1322,7 +1322,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Premium_Men_jogger',
                                 25000,
-                                'men up & dowm 6.png',
+                                'images/men up & dowm 6.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1333,14 +1333,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 10 -->
+                <!-- PRODUCT 11 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men up & down 7.png"
+                            src="images/men up & down 7.png"
                             alt="Premium_Men's_jacket's_Set"
                         >
 
@@ -1364,7 +1364,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Premium_Men_jacket s set',
                                 25000,
-                                'men up & dowm 7.png',
+                                'images/men up & dowm 7.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1375,14 +1375,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                  <!-- PRODUCT 11 -->
+                  <!-- PRODUCT 12 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men up & down 8.png"
+                            src="images/men up & down 8.png"
                             alt="Premium_Men's_Jogger's_Set--GREEN"
                         >
 
@@ -1406,7 +1406,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Premium_Men_jogger s_Set--GREEN',
                                 25000,
-                                'men up & dowm 8.png',
+                                'images/men up & dowm 8.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1416,14 +1416,14 @@ function addToCart(name, price, image, category) {
                     </div>
                 </div>
 
-                   <!-- PRODUCT 12 -->
+                   <!-- PRODUCT 13 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men up & down 9.png"
+                            src="images/men up & down 9.png"
                             alt="Men_2_in_1_T_Shirt_&_Shorts_Set--ASH"
                         >
 
@@ -1447,7 +1447,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Men_2_in_1_T_Shirt_&_Shorts_Set--ASH',
                                 15000,
-                                'men up & dowm 9.png',
+                                'images/men up & dowm 9.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1458,14 +1458,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                  <!-- PRODUCT 13 -->
+                  <!-- PRODUCT 14 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men jogger up & down.png"
+                            src="images/men jogger up & down.png"
                             alt="Premium_Men's_Jogger's_Set"
                         >
 
@@ -1489,7 +1489,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 '2in1_Men s_jogger_Set-ASH',
                                 25000,
-                                'men jogger up & dowm.png',
+                                'images/men jogger up & dowm.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1500,14 +1500,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                  <!-- PRODUCT 14 -->
+                  <!-- PRODUCT 15 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men jogger up & down 1.png"
+                            src="images/men jogger up & down 1.png"
                             alt="Premium_Men's_Jogger's_Set"
                         >
 
@@ -1531,7 +1531,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Premium_Men_jogger',
                                 25000,
-                                'men jogger up & dowm 1.png',
+                                'images/men jogger up & dowm 1.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1542,14 +1542,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                  <!-- PRODUCT 15 -->
+                  <!-- PRODUCT 16 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men jogger up & down 2.png"
+                            src="images/men jogger up & down 2.png"
                             alt="Premium_Men's_Jogger's_Set"
                         >
 
@@ -1573,7 +1573,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 '2 in 1__Mens_Set_Of_Hoodie_And_joggers',
                                 25000,
-                                'men Jogger up & down 2.png',
+                                'images/men jogger up & down 2.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1584,14 +1584,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                  <!-- PRODUCT 16 -->
+                  <!-- PRODUCT 17 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men jogger up & down 3.png"
+                            src="images/men jogger up & down 3.png"
                             alt="Premium_Men's_Jogger's_Set-BLUE"
                         >
 
@@ -1615,7 +1615,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Premium_Men_jogge s_Set-BLUE ',
                                  25000,
-                                'men jogger up & dowm 3.png',
+                                'images/men jogger up & down 3.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1625,14 +1625,14 @@ function addToCart(name, price, image, category) {
                     </div>
 
                 </div>
-                 <!-- PRODUCT 17 -->
+                 <!-- PRODUCT 18 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men baggy trouser.png"
+                            src="images/men baggy trouser.png"
                             alt="Baggy Trousers_BLACK"
                         >
 
@@ -1659,7 +1659,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Baggy Trouser_BLACK',
                                 16000,
-                                'men baggy trouser.png',
+                                'images/men baggy trouser.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1670,14 +1670,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                 <!-- PRODUCT 18 -->
+                 <!-- PRODUCT 19 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men baggy trouser 2.png"
+                            src="images/men baggy trouser 2.png"
                             alt="Baggy legged designed jogger_ASH"
                         >
 
@@ -1704,7 +1704,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Baggy legged designed jogger_ASH',
                                 16000,
-                                'men baggy trouser 2.png',
+                                'images/men baggy trouser 2.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1715,14 +1715,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                 <!-- PRODUCT 19 -->
+                 <!-- PRODUCT 20 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men baggy trouser 3.png"
+                            src="images/men baggy trouser 3.png"
                             alt="Baggy Trousers"
                         >
 
@@ -1749,7 +1749,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'ZAFUL PALAZZO JOGGERS',
                                 15000,
-                                'men baggy trouser 3.png',
+                                'images/men baggy trouser 3.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1760,14 +1760,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                 <!-- PRODUCT 20 -->
+                 <!-- PRODUCT 21 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="baggy top 1.png"
+                            src="images/baggy top 1.png"
                             alt="Baggy TOP"
                         >
 
@@ -1794,7 +1794,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Baggy TOPs',
                                  6000,
-                                'baggy top 1.png',
+                                'images/baggy top 1.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1805,14 +1805,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                 <!-- PRODUCT 21 -->
+                 <!-- PRODUCT 22 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men baggy trouser 4.png"
+                            src="images/men baggy trouser 4.png"
                             alt="Causal Palazzo"
                         >
 
@@ -1839,7 +1839,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Casual Palazzo',
                                 10000,
-                                'men baggy trouser 4.png',
+                                'images/men baggy trouser 4.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1850,14 +1850,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                 <!-- PRODUCT 22 -->
+                 <!-- PRODUCT 23 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="men baggy trouser 5.png"
+                            src="images/men baggy trouser 5.png"
                             alt="Baggy Trousers"
                         >
 
@@ -1884,7 +1884,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Baggy TRouser_ASH',
                                 10000,
-                                'men baggy trouser 5.png',
+                                'images/men baggy trouser 5.png',
                                 'men\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1895,14 +1895,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                 <!-- PRODUCT 4 -->
+                 <!-- PRODUCT 24 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="Nabeelah hijab.png"
+                            src="image/Nabeelah hijab.png"
                             alt="Classic hijab"
                         >
 
@@ -1929,7 +1929,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Classic hijab',
                                 22000,
-                                'nabeelah hijab.png',
+                                'image/Nabeelah hijab.png',
                                 'Women\\'
                                 )"
                         >    🛒 Add to Cart 
@@ -1939,14 +1939,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 5 -->
+                <!-- PRODUCT 25 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="hijab 1.png"
+                            src="images/hijab 1.png"
                             alt="Premium Hijab"
                         >
 
@@ -1971,7 +1971,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Premium Hijab',
                                 5000,
-                                'hijab 1.png',
+                                'images/hijab 1.png',
                                 'women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -1982,14 +1982,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 6 -->
+                <!-- PRODUCT 26 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="hijab.png"
+                            src="images/hijab.png"
                             alt="cream_color_Hijab"
                         >
 
@@ -2016,7 +2016,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Cream_Color_Hijab',
                                 10000,
-                                'hijab.png',
+                                'images/hijab.png',
                                 'women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -2027,14 +2027,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 7 -->
+                <!-- PRODUCT 27 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="crop top & trouser.png"
+                            src="images/crop top & trouser.png"
                             alt="Classic Palazzo set"
                         >
 
@@ -2061,7 +2061,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Yellow_Set_Of_Baggy',
                                  14000,
-                                'crop top & trouser.png',
+                                'images/crop top & trouser.png',
                                 'Women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -2072,14 +2072,14 @@ function addToCart(name, price, image, category) {
 
                 </div>
 
-                <!-- PRODUCT 8 -->
+                <!-- PRODUCT 28 -->
 
                 <div class="product-card">
 
                     <div class="product-image">
 
                         <img
-                            src="crop top & trouser 1.png"
+                            src="images/crop top & trouser 1.png"
                             alt="Black_Set_Of_Baggy"
                         >
 
@@ -2108,7 +2108,7 @@ function addToCart(name, price, image, category) {
                             onclick="addToCart(
                                 'Black_Set_Of_Baggy',
                                  12000,
-                                'crop top & trouser 1.png',
+                                'images/crop top & trouser 1.png',
                                 'women\\'
                                 )"
                         >    🛒 Add to Cart    
@@ -2154,7 +2154,7 @@ function addToCart(name, price, image, category) {
 
             <div class="footer-brand">
 
-                <h2>May KDL_COLLECTION</h2>
+                <h2> KDL_COLLECTION</h2>
 
                 <p>
                     Classic fashion, modern elegance.
@@ -2208,7 +2208,7 @@ function addToCart(name, price, image, category) {
 
                     <li>
                         <a href="mailto:maykdlcollection@gmail.com">
-                            maykdlcollection@gmail.com
+                            kdlcollection@gmail.com
                         </a>
                     </li>
 
@@ -2252,18 +2252,108 @@ function addToCart(name, price, image, category) {
 
         <div class="copyright">
 
-            © 2026 May KDL_COLLECTION.
+            © 2026  KDL_COLLECTION.
             All Rights Reserved.
 
         </div>
 
     </footer>
 <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Get the existing product grid
+    const productsGrid = document.getElementById("productsGrid");
+
+    // Get products saved from the admin dashboard
+    const adminProducts = JSON.parse(
+        localStorage.getItem("mayKDLProducts")
+    ) || [];
+
+    // Display admin products on the catalogue page
+    adminProducts.forEach(function (product) {
+
+        const card = document.createElement("div");
+        card.className = "product-card";
+
+        const imageContainer = document.createElement("div");
+        imageContainer.className = "product-image";
+
+        const image = document.createElement("img");
+        image.src = product.image;
+        image.alt = product.name;
+
+        imageContainer.appendChild(image);
+
+        const info = document.createElement("div");
+        info.className = "product-info";
+
+        const category = document.createElement("span");
+        category.className = "product-category";
+        category.textContent = product.category;
+
+        const name = document.createElement("h3");
+        name.textContent = product.name;
+
+        const price = document.createElement("p");
+        price.className = "price";
+        price.textContent =
+            "₦" + Number(product.price).toLocaleString("en-NG");
+
+        const button = document.createElement("button");
+        button.className = "add-cart";
+        button.textContent = "🛒 Add to Cart";
+
+        button.addEventListener("click", function () {
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            const existingProduct = cart.find(function (item) {
+                return item.name === product.name;
+            });
+
+            if (existingProduct) {
+                existingProduct.quantity =
+                    (Number(existingProduct.quantity) || 0) + 1;
+            } else {
+                cart.push({
+                    name: product.name,
+                    price: Number(product.price),
+                    image: product.image,
+                    category: product.category,
+                    quantity: 1
+                });
+            }
+
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            alert(product.name + " added to your cart!");
+        });
+
+        info.appendChild(category);
+        info.appendChild(name);
+        info.appendChild(price);
+        info.appendChild(button);
+
+        card.appendChild(imageContainer);
+        card.appendChild(info);
+
+        productsGrid.appendChild(card);
+
+    });
+
+});
+</script>
+
+<script>
     function addToCart(name,price,image,category){
 
         let cart = JSON.parse(localStorage.getItem("cart"))||[];
 
-        let existingProduct = cart.find(product => product,name === name);
+        //check wheather this exact product already exists
+         let existingProduct = cart.find(product => product.name === name &&
+                 product.category === category
+
+         );
 
         if(existingProduct){
             existingProduct.quantity +=1;
